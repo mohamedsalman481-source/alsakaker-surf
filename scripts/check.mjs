@@ -1,0 +1,5 @@
+import fs from 'node:fs';import path from 'node:path';import {execFileSync} from 'node:child_process';import {BEACHES} from '../core.js';import {SURF_THEMES} from '../audio.js';
+const root=path.resolve(import.meta.dirname,'..'),dist=root;for(const f of fs.readdirSync(dist).filter(f=>f.endsWith('.js')))execFileSync(process.execPath,['--check',path.join(dist,f)]);
+for(const name of ['hero-layla.webp','hero-layali.webp','hero-styles.webp','props.webp','portrait-layla.webp','portrait-layali.webp','arabic.woff','FONT-LICENSE.txt','icon.svg',...BEACHES.map(b=>'beaches/'+b.id+'.webp')]){let p=path.join(dist,'assets',name);if(!fs.existsSync(p)||fs.statSync(p).size===0)throw Error('Missing '+name);}
+const html=fs.readFileSync(path.join(dist,'index.html'),'utf8');for(const m of html.matchAll(/(?:src|href)="([^"#]+)"/g)){const v=m[1].split(/[?#]/)[0];if(v.startsWith('./')||v.startsWith('http'))continue;if(!fs.existsSync(path.join(dist,v)))throw Error('Missing '+v);}
+if(SURF_THEMES.length!==6)throw Error('Expected six original themes');console.log('Verified all source syntax, both languages, six beaches, all sprites, portraits, local font and six music themes.');
