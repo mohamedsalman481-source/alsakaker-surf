@@ -1,0 +1,5 @@
+Alsakaker Wave Riders — Challenge Edition
+Source commit: c8753d2b51c2230cb9212fafb83dff8a38e6c98b
+Arabic + English
+Game files flattened from dist/ to repository root; test/tool paths adjusted.
+No hosting identity, credentials or Git history included.
