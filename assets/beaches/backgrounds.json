@@ -1,0 +1,44 @@
+{
+  "alexandria": {
+    "src": "assets/beaches/alexandria.webp",
+    "width": 1536,
+    "height": 864,
+    "horizonRatio": 0.31,
+    "sizeBytes": 177700
+  },
+  "agami": {
+    "src": "assets/beaches/agami.webp",
+    "width": 1536,
+    "height": 864,
+    "horizonRatio": 0.31,
+    "sizeBytes": 119272
+  },
+  "sahel": {
+    "src": "assets/beaches/sahel.webp",
+    "width": 1536,
+    "height": 864,
+    "horizonRatio": 0.31,
+    "sizeBytes": 140108
+  },
+  "sokhna": {
+    "src": "assets/beaches/sokhna.webp",
+    "width": 1536,
+    "height": 864,
+    "horizonRatio": 0.31,
+    "sizeBytes": 127992
+  },
+  "hurghada": {
+    "src": "assets/beaches/hurghada.webp",
+    "width": 1536,
+    "height": 864,
+    "horizonRatio": 0.31,
+    "sizeBytes": 138736
+  },
+  "dahab": {
+    "src": "assets/beaches/dahab.webp",
+    "width": 1536,
+    "height": 864,
+    "horizonRatio": 0.31,
+    "sizeBytes": 103654
+  }
+}
